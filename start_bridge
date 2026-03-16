@@ -1,0 +1,9 @@
+#!/bin/bash
+cd /ooye
+
+if [ -e NEED_PACKAGE_SETUP ]; then
+  npm install
+  rm NEED_PACKAGE_SETUP
+fi
+
+npm run start

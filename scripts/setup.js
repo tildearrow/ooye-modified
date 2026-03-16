@@ -230,7 +230,11 @@ function defineEchoHandler() {
 				if (client.description?.match(/out.of.your.element/i)) {
 					return true
 				} else {
-					return "Description must name or link Out Of Your Element"
+                                        // here is some rationale for me to disable this check.
+                                        // according to somebody, bridges are a violation of Discord ToS.
+                                        // I feel disappointed for doing so but I don't want to risk losing my community...
+					//return "Description must name or link Out Of Your Element"
+					return true
 				}
 			}
 		})

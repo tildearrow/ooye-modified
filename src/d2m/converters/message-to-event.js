@@ -933,8 +933,11 @@ async function messageToEvent(message, guild, options = {}, di) {
 	}
 
 	// Then embeds
-	const urlPreviewEnabled = select("guild_space", "url_preview", {guild_id: guild?.id}).pluck().get() ?? 1
+	//const urlPreviewEnabled = select("guild_space", "url_preview", {guild_id: guild?.id}).pluck().get() ?? 1
+	const urlPreviewEnabled = false;
 	for (const embed of message.embeds || []) {
+                // fuck it all
+                continue;
 		if (!urlPreviewEnabled && !message.author?.bot) {
 			continue // show embeds for everyone if enabled, or bot users only if disabled (bots often send content in embeds)
 		}
