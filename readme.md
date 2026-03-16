@@ -1,3 +1,7 @@
+# MODIFIED
+
+this is a modified version of OOYE used in tildearrow's Matrix homeserver.
+
 # Out Of Your Element
 
 <img src="docs/img/icon.png" height="128" width="128">
